@@ -1,0 +1,766 @@
+[
+  {
+    "college": "ACEG",
+    "college_name": "A C E ENGINEERING COLLEGE (AUTONOMOUS), GHATKESAR - ACEG"
+  },
+  {
+    "college": "AKIT",
+    "college_name": "ABDULKALAM INST OF TECHNOLOGY AND SCI, KOTHAGUDEM - AKIT"
+  },
+  {
+    "college": "AIZA",
+    "college_name": "AIZZA COLLEGE OF ENGG AND TECHNOLOGY, MANCHERIAL - AIZA"
+  },
+  {
+    "college": "AITH",
+    "college_name": "ANNAMACHARYA INST OF TECHNOLOGY AND SCI (AUTONOMOUS), HAYATHNAGAR - AITH"
+  },
+  {
+    "college": "BOSE",
+    "college_name": "ANU BOSE INSTT OF TECHNOLOGY FOR WOMENS, PALONCHA - BOSE"
+  },
+  {
+    "college": "ANRK",
+    "college_name": "ANURAG ENGINEERING COLLEGE AUTONOMOUS, KODAD - ANRK"
+  },
+  {
+    "college": "CVSR",
+    "college_name": "ANURAG UNIVERSITY (FORMERLY ANURAG GRP OF INSTNS- CVSR COLL OF ENGG), GHATKESAR - CVSR"
+  },
+  {
+    "college": "ARJN",
+    "college_name": "ARJUN COLLEGE OF TECHNOLOGY AND SCIENCE AUTONOMOUS, BATASINGARAM - ARJN"
+  },
+  {
+    "college": "AURG",
+    "college_name": "AURORAS SCIENTIFIC AND TECHNOLOGICAL INSTITUTE, GHATKESAR - AURG"
+  },
+  {
+    "college": "AVIH",
+    "college_name": "AVANTHI INST OF ENGG AND TECHNOLOGY, HAYATHNAGAR - AVIH"
+  },
+  {
+    "college": "ASRA",
+    "college_name": "AVANTHIS SCIENTIFIC TECH AND RESEARCH ACADEMY, HAYATHNAGAR - ASRA"
+  },
+  {
+    "college": "AVNI",
+    "college_name": "AVN INST OF ENGG TECHNOLOGY (AUTONOMOUS), IBRAHIMPATNAM - AVNI"
+  },
+  {
+    "college": "AZAD",
+    "college_name": "AZAD COLLEGE OF ENGINEERING AND TECHNOLOGY, MOINABAD - AZAD"
+  },
+  {
+    "college": "BVRI",
+    "college_name": "B V RAJU INSTITUTE OF TECHNOLOGY, NARSAPUR - BVRI"
+  },
+  {
+    "college": "BITN",
+    "college_name": "BALAJI INSTITUTE OF TECHNOLOGY AND SCI (AUTONOMOUS), NARSAMPET - BITN"
+  },
+  {
+    "college": "BIET",
+    "college_name": "BHARAT INSTITUTE OF ENGG AND TECHNOLOGY, IBRAHIMPATNAM - BIET"
+  },
+  {
+    "college": "BSKR",
+    "college_name": "BHASKAR ENGINEERING COLLEGE, YENKAPALLY - BSKR"
+  },
+  {
+    "college": "BPCP",
+    "college_name": "BHASKAR PHARMACY COLLEGE, YENKAPALLY - BPCP"
+  },
+  {
+    "college": "BREW",
+    "college_name": "BHOJREDDY ENGINEERING COLLEGE FOR WOMEN, SAIDABAD - BREW"
+  },
+  {
+    "college": "BNPW",
+    "college_name": "BOJJAM NARASIMHULU PHARM COLL FOR WOMEN, SAIDABAD - BNPW"
+  },
+  {
+    "college": "BOMA",
+    "college_name": "BOMMA INST OF TECHNOLOGY AND SCI, KHAMMAM - BOMA"
+  },
+  {
+    "college": "BRIG",
+    "college_name": "BRILLIANT GRAMMER SCHOOL EDNL SOC GRP OF INSTNS (AUTONOMOUS), HAYATHNAGAR - BRIG"
+  },
+  {
+    "college": "BRIL",
+    "college_name": "BRILLIANT INSTT OF ENGG AND TECHNOLOGY AUTONOMOUS, HAYATHNAGAR - BRIL"
+  },
+  {
+    "college": "BVRW",
+    "college_name": "BVRIT COLLEGE OF ENGINEERING FOR WOMEN (AUTONOMOUS), BACHUPALLY - BVRW"
+  },
+  {
+    "college": "CMRK",
+    "college_name": "C M R COLLEGE OF ENGG AND TECHNOLOGY (AUTONOMOUS), KANDLAKOYA - CMRK"
+  },
+  {
+    "college": "CBIT",
+    "college_name": "CHAITANYA BHARATHI INSTITUTE OF TECHNOLOGY, GANDIPET - CBIT"
+  },
+  {
+    "college": "CJIT",
+    "college_name": "CHRISTU JYOTHI INSTITUTE OF TECHNOLOGY AND SCI, JANGAON - CJIT"
+  },
+  {
+    "college": "CMRN",
+    "college_name": "CMR ENGG COLLEGE (AUTONOMOUS), KANDLAKOYA - CMRN"
+  },
+  {
+    "college": "CMRM",
+    "college_name": "CMR INSTITUTE OF TECHNOLOGY (AUTONOMOUS), KANDLAKOYA - CMRM"
+  },
+  {
+    "college": "CMRG",
+    "college_name": "CMR TECHNICAL CAMPUS (AUTONOMOUS), KANDLAKOYA - CMRG"
+  },
+  {
+    "college": "CRIT",
+    "college_name": "CRIMSON INSTITUTE OF TECHNOLOGY, BANDLAGUDA - CRIT"
+  },
+  {
+    "college": "WESL",
+    "college_name": "CSI WESLEY INST OF TECHNOLOGY AND SCIENCES, SECUNDERABAD - WESL"
+  },
+  {
+    "college": "DRKI",
+    "college_name": "D R K INSTITUTE OF SCI AND TECHNOLOGY, BOWRAMPET - DRKI"
+  },
+  {
+    "college": "DARE",
+    "college_name": "DARIPALLY ANANTHA RAMULU COLLOF ENGGAND TECH, KHAMMAM - DARE"
+  },
+  {
+    "college": "DCET",
+    "college_name": "DECCAN COLLEGE OF ENGINEERING AND TECHNOLOGY, DARUSSALAM - DCET"
+  },
+  {
+    "college": "DSOP",
+    "college_name": "DECCAN SCHOOL OF PHARMACY, NAMPALLY - DSOP"
+  },
+  {
+    "college": "VRKW",
+    "college_name": "DR VRK WOMENS COLL OF ENGG AND TECHNOLOGY, MOINABAD - VRKW"
+  },
+  {
+    "college": "ELEN",
+    "college_name": "ELLENKI COLLGE OF ENGG AND TECHNOLOGY (AUTONOMOUS), PATANCHERU - ELEN"
+  },
+  {
+    "college": "GNTW",
+    "college_name": "G NARAYNAMMA INSTITUTE OF TECHNOLOGY AND SCI, SHAIKPET - GNTW"
+  },
+  {
+    "college": "GPRP",
+    "college_name": "G P R COLLEGE OF PHARMACY, MEHDIPATNAM - GPRP"
+  },
+  {
+    "college": "GATE",
+    "college_name": "GATE INSTITUTE OF TECHNOLOGYAND SCIENCES, KODAD - GATE"
+  },
+  {
+    "college": "GCTC",
+    "college_name": "GEETANJALI COLLEGE OF ENGG AND TECHNOLOGY (AUTONOMOUS), KEESARA - GCTC"
+  },
+  {
+    "college": "GCPK",
+    "college_name": "GEETHANJALI COLL OF PHARM, KEESARA - GCPK"
+  },
+  {
+    "college": "GLOB",
+    "college_name": "GLOBAL INST OF ENGINEERING AND TECHNOLOGY (AUTONOMOUS), CHILKUR - GLOB"
+  },
+  {
+    "college": "GLWC",
+    "college_name": "GOKARAJU LAILAVATHI ENGINEERING COLLEGE, BACHUPALLY - GLWC"
+  },
+  {
+    "college": "GRCP",
+    "college_name": "GOKARAJU RANGARAJU COLLEGE OF PHARMACY, BACHUPALLI - GRCP"
+  },
+  {
+    "college": "GRRR",
+    "college_name": "GOKARAJU RANGARAJU INSTITUTE OF ENGG AND TECH (AUTONOMOUS), BACHUPALLY - GRRR"
+  },
+  {
+    "college": "KSGI",
+    "college_name": "GOVERNMENT ENGINEERING COLLEGE KOSGI, KOSGI - KSGI"
+  },
+  {
+    "college": "GURU",
+    "college_name": "GURU NANAK INSTITUTIONS TECHNICAL CAMPUS (AUTONOMOUS), IBRAHIMPATAN - GURU"
+  },
+  {
+    "college": "GNIT",
+    "college_name": "GURUNANAK INST OF TECHNOLOGY (AUTONOMOUS), IBRAHIMPATAN - GNIT"
+  },
+  {
+    "college": "HOLY",
+    "college_name": "HOLY MARY INSTITUTE OF TECH SCIENCE (AUTONOMOUS), KEESARA - HOLY"
+  },
+  {
+    "college": "HITM",
+    "college_name": "HYDERABAD INST OF TECHNOLOGY AND MGMT (AUTONOMOUS), MEDCHAL - HITM"
+  },
+  {
+    "college": "IITT",
+    "college_name": "INDUR INSTITUTE OF ENGINEERING AND TECHNOLOGY, SIDDIPET - IITT"
+  },
+  {
+    "college": "IARE",
+    "college_name": "INSTITUTE OF AERONAUTICAL ENGINEERING, DUNDIGAL - IARE"
+  },
+  {
+    "college": "ISLC",
+    "college_name": "ISL ENGINEERING COLLEGE (AUTONOMOUS), BANDLAGUDA - ISLC"
+  },
+  {
+    "college": "JBIT",
+    "college_name": "J B INSTITUTE OF ENGG AND TECHNOLOGY (AUTONOMOUS), YENKAPALLY - JBIT"
+  },
+  {
+    "college": "JPNE",
+    "college_name": "JAYA PRAKASH NARAYAN COLLEGE OF ENGINEERING (AUTONOMOUS), MAHABUBNAGAR - JPNE"
+  },
+  {
+    "college": "JAYA",
+    "college_name": "JAYAMUKHI INSTITUTE OF TECHNOLOGY AND SCIS (AUTONOMOUS), NARSAMPET - JAYA"
+  },
+  {
+    "college": "JNTM",
+    "college_name": "JNTUH UNIVERSITY COLLEGE OF ENGG MANTHANI, MANTHANI - JNTM"
+  },
+  {
+    "college": "JNTH",
+    "college_name": "JNTUH UNIVERSITY COLLEGE OF ENGG SCI AND TECH HYDERABAD, HYDERABAD - JNTH"
+  },
+  {
+    "college": "JNKR",
+    "college_name": "JNTUH UNIVERSITY COLLEGE OF ENGINEERING JAGITIAL (AUTONOMOUS), JAGITIAL - JNKR"
+  },
+  {
+    "college": "JNMB",
+    "college_name": "JNTUH UNIVERSITY COLLEGE OF ENGINEERING MAHABUBABAD, MAHABUBABAD - JNMB"
+  },
+  {
+    "college": "JNPL",
+    "college_name": "JNTUH UNIVERSITY COLLEGE OF ENGINEERING PALAIR, PALAIR - JNPL"
+  },
+  {
+    "college": "JNTR",
+    "college_name": "JNTUH UNIVERSITY COLLEGE OF ENGINEERING RAJANNA SIRCILLA, AGRAHARAM RAJANNA SIRCILLA - JNTR"
+  },
+  {
+    "college": "JNTS",
+    "college_name": "JNTUH UNIVERSITY COLLEGE OF ENGINEERING SULTANPUR, SULTANPUR - JNTS"
+  },
+  {
+    "college": "JNWN",
+    "college_name": "JNTUH UNIVERSITY COLLEGE OF ENGINEERING WANAPARTHY, NARSINGAYAPALLY VILLAGE - JNWN"
+  },
+  {
+    "college": "JNTP",
+    "college_name": "JNTUH UNIVERSITY COLLEGE OF PHARMACEUTICAL SCIENCES SULTANPUR, SULTANPUR - JNTP"
+  },
+  {
+    "college": "JOGI",
+    "college_name": "JOGINPALLY B R ENGINEERING COLLEGE (AUTONOMOUS), YENKAPALLY - JOGI"
+  },
+  {
+    "college": "JMTS",
+    "college_name": "JYOTHISHMATHI INSTITUTE OF TECHNOLOGY AND SCI (AUTONOMOUS), KARIMNAGAR - JMTS"
+  },
+  {
+    "college": "KUCESF",
+    "college_name": "K U COLLEGE OF ENGG KOTHAGUDEM - SELF FINANCE, KOTHAGUDEM - KUCESF"
+  },
+  {
+    "college": "KUCE",
+    "college_name": "K U COLLEGE OF ENGG KOTHAGUDEM, KOTHAGUDEM - KUCE"
+  },
+  {
+    "college": "KUCP",
+    "college_name": "K U COLLEGE OF PHARMACEUTICAL SCIENCES, WARANGAL - KUCP"
+  },
+  {
+    "college": "KITW",
+    "college_name": "KAKATIYA INST OF TECHNOLOGY SCI FOR WOMEN, NIZAMABAD - KITW"
+  },
+  {
+    "college": "KITS",
+    "college_name": "KAKATIYA INSTITUTE OF TECHNOLOGY AND SCI, WARANGAL - KITS"
+  },
+  {
+    "college": "KTKM",
+    "college_name": "KAMALA INSTITUTE OF TECHNOLOGY AND SCIENCE (AUTONOMOUS), HUZURABAD - KTKM"
+  },
+  {
+    "college": "KNRR",
+    "college_name": "KASIREDDY NARAYANAREDDY COLL ENGG RES AUTONOMOUS, HAYATHNAGAR - KNRR"
+  },
+  {
+    "college": "KMCE",
+    "college_name": "KESHAV MEMORIAL COLLEGE OF ENGINEERING, IBRAHIMPATAN - KMCE"
+  },
+  {
+    "college": "KMEC",
+    "college_name": "KESHAV MEMORIAL ENGINEERING COLLEGE, KACHWANISINGARAM - KMEC"
+  },
+  {
+    "college": "KMIT",
+    "college_name": "KESHAV MEMORIAL INST OF TECHNOLOGY, NARAYANAGUDA - KMIT"
+  },
+  {
+    "college": "KGRH",
+    "college_name": "KG REDDY COLLEGE OF ENGG AND TECHNOLOGY (AUTONOMOUS), MOINABAD - KGRH"
+  },
+  {
+    "college": "KLRT",
+    "college_name": "KLRCOLLEGE OF ENGG AND TECHNOLOGY PALONCHA, PALONCHA - KLRT"
+  },
+  {
+    "college": "KDDW",
+    "college_name": "KODADA INST OF TECHNOLOGY AND SCIENCE FOR WOMEN, KODADA - KDDW"
+  },
+  {
+    "college": "KPRT",
+    "college_name": "KOMMURI PRATAP REDDY INST OF TECHNOLOGY (AUTONOMOUS), GHATKESAR - KPRT"
+  },
+  {
+    "college": "KPRC",
+    "college_name": "KPRIT COLLEGE OF ENGINEERING (AUTONOMOUS), GHATKESAR - KPRC"
+  },
+  {
+    "college": "KCEA",
+    "college_name": "KSHATRIYA COLLEGE OF ENGINEERING, ARMOOR - KCEA"
+  },
+  {
+    "college": "KUWL",
+    "college_name": "KU COLLEGE OF ENGINEERING AND TECHNOLOGY, WARANGAL - KUWL"
+  },
+  {
+    "college": "LRDS",
+    "college_name": "LORDS INSTITUTE OF ENGINEERING AND TECHNOLOGY (AUTONOMOUS), HIMAYATSAGAR - LRDS"
+  },
+  {
+    "college": "MJCT",
+    "college_name": "M J COLLEGE OF ENGINEERING AND TECHNOLOGY, BANJARA HILLS - MJCT"
+  },
+  {
+    "college": "MLID",
+    "college_name": "M L R INSTITUTE OF TECHNOLOGY (AUTONOMOUS), DUNDIGAL - MLID"
+  },
+  {
+    "college": "MVSR",
+    "college_name": "M V S R ENGINEERING COLLEGE (AUTONOMOUS), NADERGUL - MVSR"
+  },
+  {
+    "college": "MDRK",
+    "college_name": "MADHIRA INSTITUTE OF TECHNOLOGY AND SCI, KODAD - MDRK"
+  },
+  {
+    "college": "MGIT",
+    "college_name": "MAHATMA GANDHI INSTITUTE OF TECHNOLOGY (AUTONOMOUS), GANDIPET - MGIT"
+  },
+  {
+    "college": "MHVR",
+    "college_name": "MAHAVEER INSTITUTE OF SCI AND TECHNOLOGY (AUTONOMOUS), BANDLAGUDA - MHVR"
+  },
+  {
+    "college": "MLRD",
+    "college_name": "MALLA REDDY COLLEGE OF ENGG TECHNOLOGY (AUTONOMOUS), MYSAMMAGUDA - MLRD"
+  },
+  {
+    "college": "MRCE",
+    "college_name": "MALLA REDDY COLLEGE OF ENGINEERING, MYSAMMAGUDA - MRCE"
+  },
+  {
+    "college": "MRCW",
+    "college_name": "MALLA REDDY ENGG COLLEGE FOR WOMEN (AUTONOMOUS), MAISAMMAGUDA - MRCW"
+  },
+  {
+    "college": "MREM",
+    "college_name": "MALLA REDDY ENGINEERING COLLEGE AND MANAGEMENT SCIENCES AUTONOMOUS, MEDCHAL - MREM"
+  },
+  {
+    "college": "MLRS",
+    "college_name": "MARRI LAXMAN REDDY INST OF TECHNOLOGY AND MANAGEMENT (AUTONOMOUS), DUNDIGAL - MLRS"
+  },
+  {
+    "college": "MECS",
+    "college_name": "MATRUSRI ENGINEERING COLLEGE ( AUTONOMOUS), HYDERABAD - MECS"
+  },
+  {
+    "college": "MAXP",
+    "college_name": "MAX INST OF PHARM SCI, KHAMMAM - MAXP"
+  },
+  {
+    "college": "MGHA",
+    "college_name": "MEGHA INST OF ENGG AND TECHNOLOGY FOR WOMEN (AUTONOMOUS), GHATKESAR - MGHA"
+  },
+  {
+    "college": "MESP",
+    "college_name": "MESCO COLLEGE OF PHARMACY, MUSTAIDPURA - MESP"
+  },
+  {
+    "college": "METH",
+    "college_name": "METHODIST COLLEGE OF ENGINEERING AND TECHNOLOGY (AUTONOMOUS), ABIDS - METH"
+  },
+  {
+    "college": "MGUNSF",
+    "college_name": "MGU COLLEGE OF ENGINEERING AND TECHNOLOGY , NALGONDA - MGUNSF"
+  },
+  {
+    "college": "MINA",
+    "college_name": "MINA INST OF ENGG AND TECHNOLOGY FOR WOMEN, MIRYALAGUDA - MINA"
+  },
+  {
+    "college": "MNRT",
+    "college_name": "MNRCOLLEGE OF ENGINEERING AND TECHNOLOGY, SANGAREDDY - MNRT"
+  },
+  {
+    "college": "MIPM",
+    "college_name": "MOONRAY INST OF PHARM SCI, RAIKAL - MIPM"
+  },
+  {
+    "college": "MTPG",
+    "college_name": "MOTHER TERESA COLLEGE OF PHARMACY, NFC NAGAR - MTPG"
+  },
+  {
+    "college": "MOTK",
+    "college_name": "MOTHER TERESA INSTITUTE OF SCI AND TECHNOLOGY (AUTONOMOUS), SATHUPALLY - MOTK"
+  },
+  {
+    "college": "MTEC",
+    "college_name": "MOTHER THERESA COLLEGE OF ENGG AND TECHNOLOGY, PEDDAPALLY - MTEC"
+  },
+  {
+    "college": "MMTZ",
+    "college_name": "MUMTAZ COLL OF ENGG TECHNOLOGY, HYDERABAD - MMTZ"
+  },
+  {
+    "college": "NNRG",
+    "college_name": "NALLA NARASIMHA REDDY EDNL SOC GRP OF INSTNS (AUTONOMOUS), GHATKESAR - NNRG"
+  },
+  {
+    "college": "NREC",
+    "college_name": "NALLAMALLA REDDY ENGINEERING COLLEGE (AUTONOMOUS), GHATKESAR - NREC"
+  },
+  {
+    "college": "NRCM",
+    "college_name": "NARSIMHAREDDY ENGINEERING COLLEGE (AUTONOMOUS), MAISAMMAGUDA - NRCM"
+  },
+  {
+    "college": "NAWB",
+    "college_name": "NAWAB SHAH ALAM KHAN COLL OF ENGG AND TECH (AUTONOMOUS), NEW MALAKPET - NAWB"
+  },
+  {
+    "college": "NGIT",
+    "college_name": "NEIL GOGTE INST OF TECHNOLOGY, KACHIVANI SINGARAM - NGIT"
+  },
+  {
+    "college": "NIET",
+    "college_name": "NETAJI INSTITUTE OF ENGINEERING AND TECHNOLOGY, CHOUTUPPAL - NIET"
+  },
+  {
+    "college": "OUCE",
+    "college_name": "O U COLLEGE OF ENGG HYDERABAD, HYDERABAD - OUCE"
+  },
+  {
+    "college": "OUCTSF",
+    "college_name": "O U COLLEGE OF TECH HYDERABAD - SELF FINANCE, HYDERABAD - OUCTSF"
+  },
+  {
+    "college": "OUCT",
+    "college_name": "O U COLLEGE OF TECH HYDERABAD, HYDERABAD - OUCT"
+  },
+  {
+    "college": "OUCESF",
+    "college_name": "OU COLLEGE OF ENGG HYDERABAD-SELF FINANCE, HYDERABAD - OUCESF"
+  },
+  {
+    "college": "PLMU",
+    "college_name": "PALAMUR UNIVERSITY, MAHABUBNAGAR - PLMU"
+  },
+  {
+    "college": "PALV",
+    "college_name": "PALLAVI ENGINEERING COLLEGE (AUTONOMOUS), KUNTLOOR - PALV"
+  },
+  {
+    "college": "PCOP",
+    "college_name": "PRINCETON COLLEGE OF PHARMACY, GHATKESAR - PCOP"
+  },
+  {
+    "college": "PETW",
+    "college_name": "PRINCETON INST OF ENGG TECH FOR WOMEN, GHATKESAR - PETW"
+  },
+  {
+    "college": "PRIW",
+    "college_name": "PRIYADARSHINI INSTITUTE OF SCIENCE & TECHNOLOGY FOR WOMEN, KHAMMAM - PRIW"
+  },
+  {
+    "college": "RBVW",
+    "college_name": "R B V R R WOMENS COLLEGE OF PHARMACY, NARAYANAGUDA - RBVW"
+  },
+  {
+    "college": "RITW",
+    "college_name": "RISHI MS INST OF ENGG AND TECH FOR WOMEN, KUKATPALLY - RITW"
+  },
+  {
+    "college": "SAIS",
+    "college_name": "SAI SPURTI INSTITUTE OF TECHNOLOGY, SATHUPALLY - SAIS"
+  },
+  {
+    "college": "SMSK",
+    "college_name": "SAMSKRUTHI COLLEGE OF ENGG AND TECHNOLOGY (AUTONOMOUS), GHATKESAR - SMSK"
+  },
+  {
+    "college": "SANA",
+    "college_name": "SANA ENGINEERING COLLGE, KODAD - SANA"
+  },
+  {
+    "college": "SNTI",
+    "college_name": "SCIENT INSTITUTE OF TECHNOLOGY AUTONOMOUS, IBRAHIMPATAN - SNTI"
+  },
+  {
+    "college": "SCET",
+    "college_name": "SHADAN COLL OF ENGINEERING AND TECHNOLOGY (AUTONOMOUS), PEERANCHERU - SCET"
+  },
+  {
+    "college": "SWET",
+    "college_name": "SHADAN WOMENS COLL OF ENGG AND TECHNOLOGY (AUTONOMOUS), KHAIRTABAD - SWET"
+  },
+  {
+    "college": "SIEI",
+    "college_name": "SIDDHARTHA INSTT OF ENGG AND TECHNOLOGY (AUTONOMOUS), IBRAHIMPATAN - SIEI"
+  },
+  {
+    "college": "SISG",
+    "college_name": "SIDDHARTHA INSTT OF TECHNOLOGY AND SCIENCES (AUTONOMOUS), GHATKESAR - SISG"
+  },
+  {
+    "college": "SSRP",
+    "college_name": "SMT SAROJINI RAMULAMMA COLLEGE OF PHARMACY, MAHABUBNAGAR - SSRP"
+  },
+  {
+    "college": "SPHN",
+    "college_name": "SPHOORTHY ENGINEERING COLLEGE (AUTONOMOUS), NADERGUL - SPHN"
+  },
+  {
+    "college": "SRHP",
+    "college_name": "SR UNIVERSITY ( FORMERLY S R ENGINEERING COLLEGE) , HASANPARTHY - SRHP"
+  },
+  {
+    "college": "CHTN",
+    "college_name": "SREE CHAITANYA COLLEGE OF ENGINEERING, KARIMNAGAR - CHTN"
+  },
+  {
+    "college": "CHTS",
+    "college_name": "SREE CHAITANYA INST OF TECHNOLOGY SCIENCES, KARIMNAGAR - CHTS"
+  },
+  {
+    "college": "SDGI",
+    "college_name": "SREE DATTHA GRP OF INSTNS (AUTONOMOUS), IBRAHIMPATAN - SDGI"
+  },
+  {
+    "college": "SDES",
+    "college_name": "SREE DATTHA INSTITUTE OF ENGINEERING AND SCIENCE (AUTONOMOUS), IBRAHIMPATAN - SDES"
+  },
+  {
+    "college": "SRYS",
+    "college_name": "SREYAS INST OF ENGG AND TECHNOLOGY (AUTONOMOUS), NAGOLE - SRYS"
+  },
+  {
+    "college": "SCIT",
+    "college_name": "SRI CHAITANYA INSTITUTE OF TECHNOLOGY AND RESEARCH AUTONOMOUS, KHAMMAM - SCIT"
+  },
+  {
+    "college": "CHET",
+    "college_name": "SRI CHAITANYA TECHNICAL CAMPUS, IBRAHIMPATAN - CHET"
+  },
+  {
+    "college": "INDU",
+    "college_name": "SRI INDU COLLEGE OF ENGG AND TECHNOLOGY (AUTONOMOUS), IBRAHIMPATAN - INDU"
+  },
+  {
+    "college": "INDI",
+    "college_name": "SRI INDU INSTITUTE OF ENGINEERING AND TECHNOLOGY (AUTONOMOUS), IBRAHIMPATAN - INDI"
+  },
+  {
+    "college": "VCOP",
+    "college_name": "SRI VENKATESWARA COLLEGE OF PHARMACY, MADHAPUR - VCOP"
+  },
+  {
+    "college": "SVES",
+    "college_name": "SRI VENKATESWARA ENGINEERING COLLEGE, SURYAPETA - SVES"
+  },
+  {
+    "college": "VITS",
+    "college_name": "SRI VISHWESWARAYA INST OF TECHNOLOGY AND SCI, MAHABUBNAGAR - VITS"
+  },
+  {
+    "college": "SDEW",
+    "college_name": "SRIDEVI WOMENS ENGINEERING COLLEGE AUTONOMOUS, GANDIPET - SDEW"
+  },
+  {
+    "college": "SNIS",
+    "college_name": "SRINIDHI INSTITUTE OF SCI AND TECHNOLOGY, GHATKESAR - SNIS"
+  },
+  {
+    "college": "MRTN",
+    "college_name": "ST MARTINS ENGINEERING COLLEGE (AUTONOMOUS), DHULAPALLY - MRTN"
+  },
+  {
+    "college": "SMCD",
+    "college_name": "ST MARYS ENGINEERING COLLEGE, DESHMUKHI - SMCD"
+  },
+  {
+    "college": "SMED",
+    "college_name": "ST MARYS GROUP OF INSTITUTIONS AUTONOMOUS, DESHMUKHI - SMED"
+  },
+  {
+    "college": "SMIC",
+    "college_name": "ST MARYS INTEGRATED CAMPUS, DESHMUKHI - SMIC"
+  },
+  {
+    "college": "SPEC",
+    "college_name": "ST PETERS ENGINEERING COLLEGE (AUTONOMOUS), MEDCHAL - SPEC"
+  },
+  {
+    "college": "STLW",
+    "college_name": "STANLEY COLLEGE OF ENGG AND TECHNOLOGY FOR WOMEN (AUTONOMOUS), ABIDS - STLW"
+  },
+  {
+    "college": "SUUP",
+    "college_name": "SULTAN UL-ULOOM COLLEGE OF PHARMACY, BANJARA HILLS - SUUP"
+  },
+  {
+    "college": "SRIW",
+    "college_name": "SUMATHI REDDY INST OF TECHNOLOGY FOR WOMEN, HASANPARTHY - SRIW"
+  },
+  {
+    "college": "SDCP",
+    "college_name": "SURABHI DAYAKAR RAO COLLEGE OF PHARMACY, GAJWEL - SDCP"
+  },
+  {
+    "college": "SVSE",
+    "college_name": "SVS GRP OF INSTNS - SVS INST OF TECH (AUTONOMOUS), HANAMKONDA - SVSE"
+  },
+  {
+    "college": "SVIT",
+    "college_name": "SWAMI VIVEKANANDA INST OF TECHNOLOGY (AUTONOMOUS), SECUNDERABAD - SVIT"
+  },
+  {
+    "college": "SBIT",
+    "college_name": "SWARNA BHARATHI INSTITUTE OF SCI AND TECHNOLOGY AUTONOMOUS, KHAMMAM - SBIT"
+  },
+  {
+    "college": "TKRC",
+    "college_name": "T K R COLLEGE OF ENGG AND TECHNOLOGY (AUTONOMOUS), MIRPET - TKRC"
+  },
+  {
+    "college": "TPCE",
+    "college_name": "TALLA PADMAVATHI COLL OF ENGINEERING (AUTONOMOUS), KAZIPET - TPCE"
+  },
+  {
+    "college": "TALP",
+    "college_name": "TALLA PADMAVATHI COLLEGE OF PHARMACY, WARANGAL - TALP"
+  },
+  {
+    "college": "TKEM",
+    "college_name": "TEEGALA KRISHNA REDDY ENGINEERING COLLEGE (AUTONOMOUS), MIRPET - TKEM"
+  },
+  {
+    "college": "TCTK",
+    "college_name": "TRINITY COLLEGE OF ENGINEERING AND TECHNOLOGY, KARIMNAGAR - TCTK"
+  },
+  {
+    "college": "TCEK",
+    "college_name": "TRINITY COLLEGE OF ENGINEERING AND TECHNOLOGY, PEDDAPALLY - TCEK"
+  },
+  {
+    "college": "TRRM",
+    "college_name": "TRR COLLEGE OF TECHNOLOGY, MEERPET - TRRM"
+  },
+  {
+    "college": "KUEWSF",
+    "college_name": "UNIVERSITY COLLEGE OF ENGG AND TECH FOR WOMEN KU CAMPUS, WARANGAL - KUEWSF"
+  },
+  {
+    "college": "VJEC",
+    "college_name": "V N R VIGNANA JYOTHI INSTITUTE OF ENGG AND TECH, BACHUPALLY - VJEC"
+  },
+  {
+    "college": "VAGE",
+    "college_name": "VAAGDEVI COLLEGE OF ENGINEERING (AUTONOMOUS), WARANGAL - VAGE"
+  },
+  {
+    "college": "VGSE",
+    "college_name": "VAAGESHWARI COLL OF ENGINEERING AUTONOMOUS, KARIMNAGAR - VGSE"
+  },
+  {
+    "college": "VGWL",
+    "college_name": "VAGDEVI ENGINEERING COLLEGE (AUTONOMOUS), WARANGAL - VGWL"
+  },
+  {
+    "college": "VMEG",
+    "college_name": "VARDHAMAN COLLEGE OF ENGINEERING, SHAMSHABAD - VMEG"
+  },
+  {
+    "college": "VASV",
+    "college_name": "VASAVI COLLEGE OF ENGINEERING, HYDERABAD - VASV"
+  },
+  {
+    "college": "VISA",
+    "college_name": "VATHSALYA INSTITUTE OF SCI AND TECHNOLOGY, BHONGIR - VISA"
+  },
+  {
+    "college": "VJIT",
+    "college_name": "VIDYAJYOTHI INSTITUTE OF TECHNOLOGY AUTONOMOUS, MOINABAD - VJIT"
+  },
+  {
+    "college": "VBIT",
+    "college_name": "VIGNAN BHARATI INSTITUTE OF TECHNOLOGY (AUTONOMOUS), GHATKESAR - VBIT"
+  },
+  {
+    "college": "VGNT",
+    "college_name": "VIGNAN INSTITUTE OF TECHNOLOGY AND SCI (AUTONOMOUS), DESHMUKHI - VGNT"
+  },
+  {
+    "college": "VMTW",
+    "college_name": "VIGNANS INST OF MANAGEMENT AND TECH FOR WOMEN AUTONOMOUS, GHATKESAR - VMTW"
+  },
+  {
+    "college": "VCPN",
+    "college_name": "VIJAY COLL OF PHARMACY, NIZAMABAD - VCPN"
+  },
+  {
+    "college": "VREC",
+    "college_name": "VIJAY RURAL ENGINEERING COLLEGE, NIZAMABAD - VREC"
+  },
+  {
+    "college": "VJYA",
+    "college_name": "VIJAYA ENGINEERING COLLEGE, KHAMMAM - VJYA"
+  },
+  {
+    "college": "VPRG",
+    "college_name": "VISION COLLEGE OF PHARMSCI AND RES, BODUPPAL - VPRG"
+  },
+  {
+    "college": "VCET",
+    "college_name": "VISWESWARAYA COLL OF ENGG AND TECHNOLOGY AUTONOMOUS, IBRAHIMPATAN - VCET"
+  },
+  {
+    "college": "VMRH",
+    "college_name": "VMR PRADEEP KUMAR INST OF ENGG & TECH, HANAMKONDA - VMRH"
+  },
+  {
+    "college": "WITS",
+    "college_name": "WARANGAL INST OF TECHNOLOGY SCIENCE, WARANGAL - WITS"
+  }
+]
